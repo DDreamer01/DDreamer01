@@ -33,17 +33,17 @@ and diving into offensive security.
 
 ## Projects
 
-- <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/files.svg" width="16" height="16" style="vertical-align:middle"> **[FileStation](https://github.com/DDreamer01/FileStation)** — Lightning-fast, single-file Python web file manager. Zero dependencies, built-in HTTPS, resumable uploads, and a glassmorphic dark UI.
-- <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/shield.svg" width="16" height="16" style="vertical-align:middle"> **[ImagiTech VPN Pro](https://github.com/DDreamer01/imagitechvpn-pro)** — One-click VPN & SSH orchestration engine for Linux VPS. Multi-protocol (VLESS, VMESS, SSH, SOCKS5, DNSTT) with a Telegram bot controller.
-- <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/telegram.svg" width="16" height="16" style="vertical-align:middle"> **[TG Downloader](https://github.com/DDreamer01/tgdownloader)** — Bulk Telegram channel file downloader with parallel transfers, resume support, and a terminal wizard + Telegram bot interface.
+- ![](https://img.shields.io/badge/--%230080FF?style=flat-square&logo=files&logoColor=white) **[FileStation](https://github.com/DDreamer01/FileStation)** — Lightning-fast, single-file Python web file manager. Zero dependencies, built-in HTTPS, resumable uploads, and a glassmorphic dark UI.
+- ![](https://img.shields.io/badge/--%23222222?style=flat-square&logo=openvpn&logoColor=white) **[ImagiTech VPN Pro](https://github.com/DDreamer01/imagitechvpn-pro)** — One-click VPN & SSH orchestration engine for Linux VPS. Multi-protocol (VLESS, VMESS, SSH, SOCKS5, DNSTT) with a Telegram bot controller.
+- ![](https://img.shields.io/badge/--%232CA5E0?style=flat-square&logo=telegram&logoColor=white) **[TG Downloader](https://github.com/DDreamer01/tgdownloader)** — Bulk Telegram channel file downloader with parallel transfers, resume support, and a terminal wizard + Telegram bot interface.
 
 ---
 
 ## GitHub Stats
 
-![DDreamer01's GitHub stats](https://github-readme-stats.vercel.app/api?username=DDreamer01&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![DDreamer01's GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=DDreamer01&show_icons=true&theme=dark&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DDreamer01&layout=compact&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DDreamer01&layout=compact&theme=dark&hide_border=true)
 
 ---
 
